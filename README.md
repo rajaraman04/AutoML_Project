@@ -117,8 +117,8 @@ Most ML projects train one model on one dataset. This platform:
 ### 1 — Clone & Setup Environment
 
 ```bash
-git clone https://github.com/rajaraman04/automl-platform.git
-cd automl-platform
+git clone https://github.com/rajaraman04/AutoML_Project.git
+cd AutoML_Project
 
 conda create -n automl-platform python=3.10 -y
 conda activate automl-platform
